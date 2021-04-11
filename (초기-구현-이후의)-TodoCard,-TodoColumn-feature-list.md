@@ -38,4 +38,6 @@
 
 * 저장되지 않는 카드 여러개 생성시, 임시저장 기능
 
+* `TodoCardViewState`를 global하게 다뤄야 하는가?
+
 * (TODO..)
